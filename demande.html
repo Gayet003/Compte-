@@ -1,0 +1,89 @@
+<!doctype html>
+<html lang="fr">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <meta name="theme-color" content="#f7f6f1">
+  <meta name="description" content="Formulaire de démonstration pour présenter une demande de prêt.">
+  <title>Présenter une demande — Ensemble</title>
+  <link rel="stylesheet" href="style.css">
+  <script src="form.js" defer></script>
+</head>
+<body>
+  <header class="site-header">
+    <div class="wrap nav">
+      <a class="brand" href="index.html" aria-label="Ensemble, accueil"><span class="brand-mark">e</span><span>nsemble<span class="brand-dot">.</span></span></a>
+      <nav class="nav-links" aria-label="Navigation principale">
+        <a href="index.html">Accueil</a>
+        <a href="processus.html">Comment ça marche</a>
+        <a class="active" aria-current="page" href="demande.html">Faire une demande</a>
+        <a href="index.html#simulateur">Simulateur</a>
+        <a href="index.html#faq">FAQ</a>
+      </nav>
+      <a class="button button-small nav-cta" href="processus.html">Voir les étapes <span aria-hidden="true">↗</span></a>
+    </div>
+  </header>
+
+  <main class="form-main">
+    <div class="wrap form-shell">
+      <div class="form-heading">
+        <div class="eyebrow"><span class="eyebrow-dot"></span>Votre projet commence ici</div>
+        <h1>Présenter une demande</h1>
+        <p>Décrivez votre besoin en quelques mots. Ce formulaire est une démonstration : les informations restent dans cette page et ne sont pas envoyées ni enregistrées.</p>
+      </div>
+      <form class="request-form" id="requestForm">
+        <div class="form-grid">
+          <div class="form-field">
+            <label for="fullName">Nom ou prénom</label>
+            <input id="fullName" name="fullName" type="text" autocomplete="name" placeholder="Ex. Aïcha M." required>
+          </div>
+          <div class="form-field">
+            <label for="email">Adresse e-mail</label>
+            <input id="email" name="email" type="email" autocomplete="email" placeholder="vous@exemple.com" required>
+          </div>
+          <div class="form-field">
+            <label for="amount">Montant envisagé (€)</label>
+            <input id="amount" name="amount" type="number" min="50" max="50000" step="50" placeholder="Ex. 1 000" required>
+          </div>
+          <div class="form-field">
+            <label for="duration">Durée envisagée</label>
+            <select id="duration" name="duration" required>
+              <option value="">Choisir une durée</option>
+              <option>Moins de 6 mois</option>
+              <option>6 à 12 mois</option>
+              <option>12 à 24 mois</option>
+              <option>Plus de 24 mois</option>
+              <option>À discuter</option>
+            </select>
+          </div>
+          <div class="form-field full">
+            <label for="project">Présentez votre projet</label>
+            <textarea id="project" name="project" maxlength="700" placeholder="À quoi servira le prêt ? Qu’aimeriez-vous réaliser ?" required></textarea>
+            <span class="form-help">Évitez d’inclure des informations personnelles ou financières sensibles.</span>
+          </div>
+        </div>
+        <label class="consent-row" for="demoConsent">
+          <input id="demoConsent" name="demoConsent" type="checkbox" required>
+          <span>Je comprends que ceci est une maquette et que mes réponses ne seront pas transmises ni conservées.</span>
+        </label>
+        <div class="form-actions">
+          <button class="button" type="submit">Voir la confirmation <span aria-hidden="true">→</span></button>
+          <span>Aucun prêt ni transfert d’argent n’est effectué.</span>
+        </div>
+        <div class="form-result" id="formResult" role="status" aria-live="polite">
+          Votre demande de démonstration est prête. Aucune information n’a été envoyée ou enregistrée.
+        </div>
+      </form>
+    </div>
+  </main>
+
+  <footer class="site-footer">
+    <div class="wrap footer-main">
+      <a class="brand brand-footer" href="index.html"><span class="brand-mark">e</span><span>nsemble<span class="brand-dot">.</span></span></a>
+      <p>Une maquette pour imaginer des projets fondés sur l’entraide.</p>
+      <a class="footer-link" href="processus.html">Comprendre les étapes</a>
+    </div>
+    <div class="wrap footer-bottom"><span>© 2026 Ensemble · Maquette sans transaction financière.</span><span>Les informations saisies ne quittent pas votre navigateur.</span></div>
+  </footer>
+</body>
+</html>
